@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Scene?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.stage.Stage?>
+
+<Stage xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+    <scene>
+        <Scene>
+            <BorderPane prefHeight="634.0" prefWidth="817.0">
+            <top>
+               <Label alignment="CENTER" prefHeight="72.0" prefWidth="422.0" text="Confirm Delete ?" BorderPane.alignment="CENTER">
+                  <BorderPane.margin>
+                     <Insets top="10.0" />
+                  </BorderPane.margin>
+                  <font>
+                     <Font size="24.0" />
+                  </font>
+               </Label>
+            </top>
+            <bottom>
+               <Pane prefHeight="62.0" prefWidth="822.0" BorderPane.alignment="CENTER">
+                  <children>
+                     <Button layoutX="690.0" layoutY="14.0" mnemonicParsing="false" text="No" />
+                     <Button layoutX="615.0" layoutY="14.0" mnemonicParsing="false" text="Yes" />
+                  </children>
+               </Pane>
+            </bottom>
+            <left>
+               <ScrollPane pannable="true" prefHeight="459.0" prefWidth="624.0" BorderPane.alignment="CENTER">
+                  <padding>
+                     <Insets bottom="20.0" left="30.0" right="20.0" top="20.0" />
+                  </padding>
+                  <BorderPane.margin>
+                     <Insets bottom="30.0" left="100.0" right="100.0" />
+                  </BorderPane.margin>
+                  <content>
+                     <VBox alignment="TOP_CENTER" prefHeight="418.0" prefWidth="563.0" />
+                  </content>
+               </ScrollPane>
+            </left></BorderPane>
+        </Scene>
+    </scene>
+</Stage>
