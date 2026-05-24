@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Scene?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.stage.Stage?>
+
+<Stage xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+    <scene>
+        <Scene>
+            <AnchorPane prefHeight="640.0" prefWidth="879.0">
+            <children>
+               <TableView layoutX="11.0" layoutY="65.0" prefHeight="558.0" prefWidth="857.0">
+                 <columns>
+                   <TableColumn prefWidth="75.0" text="C1" />
+                   <TableColumn prefWidth="75.0" text="C2" />
+                 </columns>
+               </TableView>
+               <Pane layoutX="11.0" prefHeight="58.0" prefWidth="857.0">
+                  <children>
+                     <Button alignment="CENTER" contentDisplay="GRAPHIC_ONLY" layoutX="787.0" layoutY="9.0" mnemonicParsing="false" prefHeight="40.0" prefWidth="57.0" text="Button" />
+                     <Button alignment="CENTER" contentDisplay="GRAPHIC_ONLY" layoutX="715.0" layoutY="9.0" mnemonicParsing="false" prefHeight="40.0" prefWidth="57.0" text="Button" />
+                     <Button alignment="CENTER" contentDisplay="GRAPHIC_ONLY" layoutX="639.0" layoutY="9.0" mnemonicParsing="false" prefHeight="39.0" prefWidth="59.0" text="Button" />
+                     <Button alignment="CENTER" contentDisplay="GRAPHIC_ONLY" layoutY="9.0" mnemonicParsing="false" prefHeight="40.0" prefWidth="61.0" text="Button" />
+                     <TextField alignment="CENTER" layoutX="400.0" layoutY="16.0" prefHeight="25.0" prefWidth="207.0" promptText="Search" />
+                     <ComboBox layoutX="206.0" layoutY="16.0" prefHeight="25.0" prefWidth="159.0" promptText="Filter by" />
+                  </children>
+               </Pane>
+            </children></AnchorPane>
+        </Scene>
+    </scene>
+</Stage>

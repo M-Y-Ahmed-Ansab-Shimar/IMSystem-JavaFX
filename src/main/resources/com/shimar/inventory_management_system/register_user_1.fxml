@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Scene?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.stage.Stage?>
+
+<Stage xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+    <scene>
+        <Scene>
+            <AnchorPane prefHeight="677.0" prefWidth="637.0">
+            <children>
+               <Pane layoutX="72.0" layoutY="26.0" prefHeight="611.0" prefWidth="514.0">
+                  <children>
+                     <Label alignment="CENTER" layoutX="187.0" layoutY="31.0" text="Register User">
+                        <font>
+                           <Font size="24.0" />
+                        </font>
+                     </Label>
+                     <Label layoutX="33.0" layoutY="108.0" text="First Name" />
+                     <Label layoutX="34.0" layoutY="151.0" text="Last Name" />
+                     <Label layoutX="37.0" layoutY="198.0" text="Date of Birth" />
+                     <TextField layoutX="165.0" layoutY="104.0" prefHeight="25.0" prefWidth="240.0" />
+                     <TextField layoutX="165.0" layoutY="147.0" prefHeight="25.0" prefWidth="239.0" />
+                     <Label layoutX="37.0" layoutY="265.0" prefHeight="17.0" prefWidth="30.0" text="Role" />
+                     <RadioButton layoutX="163.0" layoutY="265.0" mnemonicParsing="false" text="Manager">
+                        <toggleGroup>
+                           <ToggleGroup fx:id="roleGroup" />
+                        </toggleGroup>
+                     </RadioButton>
+                     <RadioButton layoutX="280.0" layoutY="265.0" mnemonicParsing="false" text="Staff" toggleGroup="$roleGroup" />
+                     <Label layoutX="36.0" layoutY="331.0" text="House Number" />
+                     <Label layoutX="36.0" layoutY="381.0" text="Street" />
+                     <Label alignment="CENTER" layoutX="42.0" layoutY="437.0" text="City" />
+                     <Label layoutX="41.0" layoutY="487.0" text="Postal Code" />
+                     <TextField layoutX="167.0" layoutY="327.0" prefHeight="25.0" prefWidth="237.0" />
+                     <TextField layoutX="166.0" layoutY="377.0" prefHeight="25.0" prefWidth="235.0" />
+                     <TextField layoutX="166.0" layoutY="433.0" prefHeight="25.0" prefWidth="235.0" />
+                     <TextField layoutX="166.0" layoutY="483.0" prefHeight="25.0" prefWidth="231.0" />
+                     <Button layoutX="418.0" layoutY="572.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="46.0" text="Next" />
+                     <Button layoutX="331.0" layoutY="572.0" mnemonicParsing="false" text="Cancel" />
+                     <TextField layoutX="167.0" layoutY="194.0" prefHeight="25.0" prefWidth="39.0" />
+                     <TextField layoutX="348.0" layoutY="194.0" prefHeight="25.0" prefWidth="53.0" promptText="Year" />
+                     <ComboBox layoutX="216.0" layoutY="194.0" prefHeight="25.0" prefWidth="115.0" promptText="Month" />
+                     <ComboBox editable="true" layoutX="167.0" layoutY="524.0" prefHeight="25.0" prefWidth="228.0" promptText="Select" />
+                     <Label layoutX="38.0" layoutY="528.0" prefHeight="17.0" prefWidth="42.0" text="Country" />
+                  </children>
+               </Pane>
+            </children></AnchorPane>
+        </Scene>
+    </scene>
+</Stage>
