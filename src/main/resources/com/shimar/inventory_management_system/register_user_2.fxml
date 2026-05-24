@@ -7,19 +7,17 @@
 <?import javafx.scene.layout.Pane?>
 <?import javafx.scene.text.Font?>
 
-<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="361.0" prefWidth="568.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
-   <children>
-      <Label layoutX="73.0" layoutY="139.0" prefHeight="20.0" prefWidth="61.0" text="Email" />
-      <Label layoutX="73.0" layoutY="214.0" text="Phone Number" />
-      <TextField layoutX="224.0" layoutY="137.0" prefHeight="25.0" prefWidth="245.0" />
-      <ComboBox layoutX="224.0" layoutY="210.0" prefHeight="25.0" prefWidth="68.0" />
-      <TextField layoutX="316.0" layoutY="210.0" prefHeight="25.0" prefWidth="153.0" promptText="Start without 0" />
-      <Button layoutX="428.0" layoutY="304.0" mnemonicParsing="false" text="Save" />
-      <Button layoutX="353.0" layoutY="304.0" mnemonicParsing="false" text="Previous" />
-      <Label alignment="CENTER" layoutX="203.0" layoutY="33.0" text="Contact Details">
-         <font>
-            <Font size="24.0" />
-         </font>
-      </Label>
-   </children>
+<Pane fx:id="paneUserRegister2" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="361.0" prefWidth="568.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+   <Label layoutX="73.0" layoutY="139.0" prefHeight="20.0" prefWidth="61.0" text="Email" />
+   <Label layoutX="73.0" layoutY="214.0" text="Phone Number" />
+   <TextField fx:id="txtUserRegister2Email" alignment="CENTER" layoutX="224.0" layoutY="137.0" prefHeight="25.0" prefWidth="245.0" promptText="Enter Email" />
+   <ComboBox fx:id="cmbCountryCode" layoutX="224.0" layoutY="210.0" prefHeight="25.0" prefWidth="68.0" />
+   <TextField fx:id="txtPhoneNumber"  alignment="CENTER" layoutX="316.0" layoutY="210.0" prefHeight="25.0" prefWidth="153.0" promptText="Start without 0" />
+   <Button layoutX="428.0" layoutY="304.0" mnemonicParsing="false" text="Save" />
+   <Button layoutX="353.0" layoutY="304.0" mnemonicParsing="false" text="Previous" />
+   <Label alignment="CENTER" layoutX="203.0" layoutY="33.0" text="Contact Details">
+      <font>
+         <Font size="24.0" />
+      </font>
+   </Label>
 </Pane>
